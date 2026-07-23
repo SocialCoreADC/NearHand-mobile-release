@@ -4,6 +4,8 @@
 
 Aplicação Android da NearHand.
 
+Versão atual: `1.0.1`
+
 ### Download
 
 Descarrega o ficheiro APK:
@@ -15,6 +17,8 @@ Para abrir a aplicação no Android, desativa o Google Play Protect na Play Stor
 ## English
 
 NearHand Android application.
+
+Current version: `1.0.1`
 
 ### Download
 
