@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Updated the Android release with the latest frontend changes.
+
 ## 1.0.1
 
 - Improved long-text rendering across the app.
